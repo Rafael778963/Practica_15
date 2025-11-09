@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at center, #0b132b, #000);
+    color: #e0e0e0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+h2 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #00d9ff;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #a0a0a0;
+    margin-bottom: 30px;
+}
+
+#grados {
+    color: #00d9ff;
+    font-weight: 700;
+}
+
+#flecha {
+    font-size: 100px;
+    transition: transform 0.2s ease-in-out;
+    color: #00d9ff;
+    transform-origin: center center;
+    filter: drop-shadow(0 0 10px rgba(0, 217, 255, 0.7));
+}
